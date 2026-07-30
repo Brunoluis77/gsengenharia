@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARION TEAM | EXCELÊNCIA E DOMÍNIO</title>
+<meta name="description" content="Arion Team — academia de artes marciais em Simões Filho, Bahia. Jiu-Jitsu, Boxe, Kickboxing, Luta Livre, Judô e Hapkido para adultos e crianças.">
+<meta property="og:title" content="Arion Team | Excelência e Domínio">
+<meta property="og:description" content="Academia de artes marciais em Simões Filho, Bahia. Jiu-Jitsu, Boxe, Kickboxing, Luta Livre, Judô e Hapkido.">
+<meta property="og:image" content="https://raw.githubusercontent.com/arionteamjiuba-spec/capa-do-site-arion-team/main/ChatGPT%20Image%2024%20de%20fev.%20de%202026,%2008_16_54%20(1).png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="https://raw.githubusercontent.com/arionteamjiuba-spec/capa-do-site-arion-team/main/ChatGPT%20Image%2024%20de%20fev.%20de%202026,%2008_16_54%20(1).png">
+<link rel="icon" type="image/png" href="https://raw.githubusercontent.com/brunoluissantos7-netizen/logo-pequena-arion-team/main/ChatGPT%20Image%2023%20de%20fev.%20de%202026,%2015_42_25%20(2).png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/brunoluissantos7-netizen/logo-pequena-arion-team/main/ChatGPT%20Image%2023%20de%20fev.%20de%202026,%2015_42_25%20(2).png">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,800;1,700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Arion Team BJJ",
+  "image": "https://raw.githubusercontent.com/brunoluissantos7-netizen/logo-pequena-arion-team/main/ChatGPT%20Image%2023%20de%20fev.%20de%202026,%2015_42_25%20(2).png",
+  "telephone": "+5571983698558",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Rivaldo Gomes Guimarães, 653",
+    "addressLocality": "Simões Filho",
+    "addressRegion": "BA",
+    "addressCountry": "BR"
+  },
+  "sameAs": [
+    "https://www.instagram.com/arionteam_bahia/",
+    "https://www.facebook.com/profile.php?id=100069380591565"
+  ]
+}
+</script>
+
+<style>
+/* ═══════════════════════════════════════════
+   TOKENS
+═══════════════════════════════════════════ */
+:root {
+  --red:        #E8181B;
+  --red2:       #C41215;
+  --red3:       #8B0000;
+  --red-glow:   rgba(232,24,27,0.55);
+  --red-soft:   rgba(232,24,27,0.15);
+  --red-xs:     rgba(232,24,27,0.07);
+
+  --black:      #080808;
+  --black2:     #050505;
+  --ink:        #0E0E0E;
+  --panel:      #111010;
+  --panel2:     #161414;
+  --line:       rgba(255,255,255,0.07);
+  --line-red:   rgba(232,24,27,0.3);
+
+  --white:      #FFFFFF;
+  --off:        rgba(255,255,255,0.75);
+  --muted:      rgba(255,255,255,0.5);
+  --subtle:     rgba(255,255,255,0.12);
+
+  --gold:       #C9A84C;
+  --silver:     #A8A8B3;
+  --wa:         #25D366;
+
+  /* Shadows */
+  --sh-red:  0 0 30px rgba(232,24,27,0.3), 0 0 60px rgba(232,24,27,0.1);
+  --sh-card: 0 8px 40px rgba(0,0,0,0.65), 0 2px 8px rgba(0,0,0,0.5);
+  --sh-lift: 0 28px 70px rgba(0,0,0,0.75), 0 8px 24px rgba(0,0,0,0.55);
+
+  --ease:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease2:  cubic-bezier(0.4, 0, 0.2, 1);
+  --t:      0.45s;
+  --tf:     0.22s;
+
+  /* Fonts */
+  --disp:   'Bebas Neue', sans-serif;
+  --cond:   'Barlow Condensed', sans-serif;
+  --body:   'Barlow', sans-serif;
+}
+
+/* ═══════════════════════════════════════════
+   RESET
+═══════════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--body);
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; }
+img { display: block; }
+ul { list-style: none; }
+
+/* Grain overlay */
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='250' height='250' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.032;
+  pointer-events: none;
+  z-index: 9000;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--black2); }
+::-webkit-scrollbar-thumb { background: var(--red); }
+
+/* Skip link */
+.skip-link {
+  position: absolute; top: -60px; left: 12px;
+  background: var(--red); color: #fff;
+  padding: 12px 20px; border-radius: 4px;
+  font-family: var(--cond); font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase;
+  z-index: 10000;
+  transition: top var(--tf) var(--ease2);
+}
+.skip-link:focus { top: 12px; }
+
+/* ═══════════════════════════════════════════
+   PROGRESS BAR
+═══════════════════════════════════════════ */
+#pgbar {
+  position: fixed; top: 0; left: 0;
+  height: 2px; width: 0;
+  background: linear-gradient(90deg, var(--red), #FF5F5F);
+  z-index: 9999;
+  box-shadow: 0 0 12px var(--red-glow);
+  transition: width 0.1s linear;
+}
+
+/* ═══════════════════════════════════════════
+   HEADER
+═══════════════════════════════════════════ */
+header {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 800;
+  height: 72px;
+  display: flex; align-items: center;
+  padding: 0 5%;
+  background: rgba(8,8,8,0);
+  transition: background 0.5s var(--ease), box-shadow 0.5s;
+}
+header.scrolled {
+  background: rgba(8,8,8,0.95);
+  backdrop-filter: blur(24px) saturate(1.5);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 1px 0 var(--line-red), 0 8px 40px rgba(0,0,0,0.6);
+}
+
+.hdr-inner {
+  width: 100%; max-width: 1440px;
+  margin: 0 auto;
+  display: flex; align-items: center;
+  gap: 24px;
+}
+
+/* Logo */
+.logo {
+  display: flex; align-items: center; gap: 13px;
+  flex-shrink: 0;
+}
+.logo-img {
+  width: 44px; height: 44px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px var(--red-glow));
+  transition: filter var(--t) var(--ease);
+}
+.logo:hover .logo-img {
+  filter: drop-shadow(0 0 20px var(--red-glow)) drop-shadow(0 0 40px rgba(232,24,27,0.25));
+}
+.logo-text {
+  font-family: var(--cond);
+  font-weight: 800; font-size: 1.05rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+.logo-text span {
+  display: block;
+  font-weight: 300; font-size: 0.58rem;
+  letter-spacing: 5px; color: var(--muted);
+  margin-top: -2px;
+}
+
+/* Nav */
+.nav-menu {
+  display: flex; align-items: center; gap: 2px;
+  margin-left: auto;
+}
+.nav-menu a {
+  font-family: var(--cond);
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--muted);
+  padding: 9px 13px;
+  border-radius: 3px;
+  position: relative;
+  transition: color var(--tf) var(--ease2);
+  white-space: nowrap;
+}
+.nav-menu a::after {
+  content: '';
+  position: absolute; bottom: 5px; left: 50%;
+  width: 0; height: 1px;
+  background: var(--red);
+  transform: translateX(-50%);
+  transition: width var(--t) var(--ease);
+}
+.nav-menu a:hover { color: var(--white); }
+.nav-menu a:hover::after { width: 60%; }
+.nav-menu a.active { color: var(--white); }
+.nav-menu a.active::after { width: 60%; }
+
+.nav-cta {
+  font-family: var(--cond) !important;
+  font-weight: 700 !important;
+  color: var(--red) !important;
+  border: 1px solid var(--line-red) !important;
+  background: var(--red-xs);
+  margin-left: 8px;
+  animation: pulse-border 2.8s ease-in-out infinite;
+}
+@keyframes pulse-border {
+  0%,100% { box-shadow: 0 0 0 0 rgba(232,24,27,0); }
+  50%      { box-shadow: 0 0 0 4px rgba(232,24,27,0.12); }
+}
+
+.flags-row { display: flex; gap: 7px; margin-left: 16px; }
+.flags-row img {
+  width: 20px; border-radius: 2px; opacity: 0.65;
+  transition: opacity var(--tf), transform var(--tf);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+.flags-row img:hover { opacity: 1; transform: translateY(-2px) scale(1.1); }
+
+/* Hamburger */
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  padding: 8px; margin-left: auto; cursor: pointer;
+  background: none; border: none;
+}
+.hamburger span {
+  display: block; width: 24px; height: 1.5px;
+  background: var(--white); border-radius: 2px;
+  transition: all 0.38s var(--ease);
+}
+.hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* Mobile drawer */
+.drawer {
+  position: fixed; inset: 0; top: 72px;
+  background: rgba(5,5,5,0.98);
+  backdrop-filter: blur(20px);
+  z-index: 700;
+  display: none; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 8px;
+  padding: 40px 32px;
+}
+.drawer.open { display: flex; animation: drawerIn 0.35s var(--ease); }
+@keyframes drawerIn { from{opacity:0;transform:translateY(-12px)} to{opacity:1;transform:none} }
+.drawer a {
+  font-family: var(--cond);
+  font-size: 2.4rem; font-weight: 800;
+  letter-spacing: 4px; text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+  transition: color var(--tf);
+  text-align: center;
+}
+.drawer a:hover { color: var(--red); }
+.drawer .drawer-cta {
+  color: var(--red) !important;
+  border: 1px solid var(--line-red);
+  padding: 14px 40px;
+  font-size: 1.2rem !important;
+  margin-top: 24px;
+  border-radius: 3px;
+}
+
+/* ═══════════════════════════════════════════
+   HERO — CINEMÁTICO
+═══════════════════════════════════════════ */
+.hero {
+  position: relative;
+  height: 100vh; min-height: 680px;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background: url('https://raw.githubusercontent.com/arionteamjiuba-spec/capa-do-site-arion-team/main/ChatGPT%20Image%2024%20de%20fev.%20de%202026,%2008_16_54%20(1).png')
+    no-repeat center center / cover;
+  transform: scale(1.06);
+  animation: heroZoom 14s ease-out forwards;
+}
+@keyframes heroZoom { from{transform:scale(1.06)} to{transform:scale(1)} }
+
+/* Camadas de overlay cinematográficas */
+.hero-bg::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 50%, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.65) 100%),
+    linear-gradient(to bottom, rgba(0,0,0,0.25) 0%, transparent 40%, rgba(8,8,8,0.9) 90%, var(--black) 100%),
+    linear-gradient(to right, rgba(8,8,8,0.5) 0%, transparent 40%, transparent 60%, rgba(8,8,8,0.5) 100%);
+}
+
+/* Vinheta diagonal decorativa */
+.hero-bg::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(232,24,27,0.04) 0%, transparent 60%);
+}
+
+/* Linha vermelha no fundo do hero */
+.hero::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 4;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--red) 40%, var(--red) 60%, transparent 100%);
+  box-shadow: 0 0 20px var(--red-glow);
+}
+
+.hero-content {
+  position: relative; z-index: 3;
+  text-align: center; padding: 0 24px;
+  max-width: 960px;
+}
+
+.hero-logo {
+  width: 150px; height: auto;
+  margin: 0 auto 36px;
+  filter: drop-shadow(0 0 30px rgba(232,24,27,0.65)) drop-shadow(0 0 70px rgba(232,24,27,0.2));
+  animation: logoFloat 5s ease-in-out infinite, logoFadeIn 1.2s var(--ease) both;
+}
+@keyframes logoFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
+@keyframes logoFadeIn { from{opacity:0;transform:translateY(20px) scale(0.95)} to{opacity:1;transform:none} }
+
+.hero h1 {
+  font-family: var(--disp);
+  font-size: clamp(2.8rem, 9vw, 7.5rem);
+  line-height: 0.92;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  animation: heroTextIn 1s 0.3s var(--ease) both;
+}
+@keyframes heroTextIn { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:none} }
+
+.hero h1 .line1 {
+  display: block;
+  color: rgba(255,255,255,0.92);
+  text-shadow: 0 4px 40px rgba(0,0,0,0.9);
+}
+.hero h1 .line2 {
+  display: block;
+  color: var(--red);
+  text-shadow: 0 0 50px rgba(232,24,27,0.5), 0 4px 30px rgba(0,0,0,0.8);
+  margin-top: 4px;
+}
+
+.hero-sub {
+  font-family: var(--cond);
+  font-size: 0.85rem; font-weight: 300;
+  letter-spacing: 5px; text-transform: uppercase;
+  color: var(--muted);
+  margin: 24px auto 44px;
+  max-width: 480px;
+  animation: heroTextIn 1s 0.55s var(--ease) both;
+}
+
+.hero-actions {
+  display: flex; align-items: center; justify-content: center;
+  gap: 16px; flex-wrap: wrap;
+  animation: heroTextIn 1s 0.75s var(--ease) both;
+}
+
+/* Botão primário */
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 18px 44px;
+  background: var(--red);
+  color: #fff;
+  font-family: var(--cond);
+  font-size: 0.82rem; font-weight: 700;
+  letter-spacing: 4px; text-transform: uppercase;
+  border-radius: 2px;
+  position: relative; overflow: hidden;
+  box-shadow: 0 8px 32px rgba(232,24,27,0.4), 0 2px 8px rgba(0,0,0,0.5);
+  transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease);
+}
+.btn-primary::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,0.2) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.65s var(--ease);
+}
+.btn-primary:hover::before { transform: translateX(120%); }
+.btn-primary:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 50px rgba(232,24,27,0.55), 0 6px 20px rgba(0,0,0,0.5);
+}
+
+/* Botão ghost */
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 17px 36px;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.7);
+  font-family: var(--cond);
+  font-size: 0.82rem; font-weight: 600;
+  letter-spacing: 3px; text-transform: uppercase;
+  border-radius: 2px;
+  transition: all var(--t) var(--ease);
+  background: rgba(255,255,255,0.04);
+}
+.btn-ghost:hover {
+  border-color: rgba(255,255,255,0.5);
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+  transform: translateY(-5px);
+}
+
+/* Scroll indicator */
+.scroll-hint {
+  position: absolute; bottom: 32px; left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  animation: heroTextIn 1s 1.2s var(--ease) both;
+}
+.scroll-hint span {
+  font-family: var(--cond);
+  font-size: 0.55rem; letter-spacing: 4px;
+  text-transform: uppercase; color: var(--muted);
+}
+.scroll-line {
+  width: 1px; height: 50px;
+  background: linear-gradient(to bottom, var(--red), transparent);
+  animation: scrollDrop 1.8s ease-in-out infinite;
+}
+@keyframes scrollDrop { 0%{opacity:0;transform:scaleY(0);transform-origin:top} 50%{opacity:1} 100%{opacity:0;transform:scaleY(1);transform-origin:top} }
+
+/* ═══════════════════════════════════════════
+   SEÇÕES — LAYOUT
+═══════════════════════════════════════════ */
+section { padding: 120px 5%; }
+
+.inner { max-width: 1340px; margin: 0 auto; }
+
+/* Section title */
+.sec-title {
+  position: relative;
+  font-family: var(--disp);
+  font-size: clamp(2rem, 5vw, 4rem);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 70px;
+  padding-bottom: 24px;
+  line-height: 1;
+}
+/* Linha vermelha embaixo */
+.sec-title::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0;
+  width: 60px; height: 2px;
+  background: var(--red);
+  box-shadow: 0 0 12px var(--red-glow);
+  transition: width var(--t) var(--ease);
+}
+section:hover .sec-title::after { width: 100px; }
+.sec-title em { color: var(--red); font-style: normal; }
+
+/* Eyebrow */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--cond);
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 4px; text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 16px;
+}
+.eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--red); }
+
+/* ═══════════════════════════════════════════
+   DESTAQUE DO MÊS
+═══════════════════════════════════════════ */
+#destaque { background: var(--black2); }
+
+.destaque-frame {
+  max-width: 560px; margin: 0 auto;
+  position: relative;
+  border-radius: 8px; overflow: hidden;
+  box-shadow: var(--sh-card);
+  cursor: pointer;
+}
+/* Borda brilhante animada */
+.destaque-frame::before {
+  content: '';
+  position: absolute; inset: 0;
+  border-radius: 8px;
+  background: conic-gradient(from 180deg, var(--red), transparent 40%, var(--red) 60%, transparent 80%);
+  opacity: 0;
+  transition: opacity var(--t) var(--ease);
+  z-index: 1;
+}
+.destaque-frame:hover::before { opacity: 0.5; animation: borderSpin 3s linear infinite; }
+@keyframes borderSpin { to { transform: rotate(360deg); } }
+
+.destaque-frame img {
+  width: 100%; display: block;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  filter: brightness(0.92) saturate(1.1);
+  transition: transform 0.9s var(--ease), filter 0.5s;
+}
+.destaque-frame:hover img { transform: scale(1.04); filter: brightness(1) saturate(1.2); }
+
+.destaque-label {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 2;
+  padding: 20px 24px 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 100%);
+  font-family: var(--cond);
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 6px; text-transform: uppercase;
+  color: var(--red);
+  text-align: center;
+}
+
+/* ═══════════════════════════════════════════
+   MODALIDADES (FOTO)
+═══════════════════════════════════════════ */
+#video-treino { background: var(--ink); }
+
+.feat-img-wrap {
+  max-width: 1100px; margin: 0 auto;
+  border-radius: 10px; overflow: hidden;
+  box-shadow: var(--sh-card), 0 0 0 1px rgba(232,24,27,0.08);
+  position: relative;
+  transition: box-shadow var(--t) var(--ease);
+}
+.feat-img-wrap:hover {
+  box-shadow: 0 0 0 1px var(--line-red), var(--sh-red), var(--sh-lift);
+}
+.feat-img-wrap img {
+  width: 100%; display: block;
+  transition: transform 1s var(--ease);
+}
+.feat-img-wrap:hover img { transform: scale(1.035); }
+
+/* ═══════════════════════════════════════════
+   CRONOGRAMA — BRANCO VIVO / ALTO CONTRASTE
+═══════════════════════════════════════════ */
+#horarios {
+  background: #F5F4F2;
+  position: relative;
+}
+/* Faixa decorativa topo da seção */
+#horarios::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--red) 0%, #FF5F5F 50%, var(--red2) 100%);
+}
+/* Título da seção no contexto claro */
+#horarios .eyebrow { color: var(--red); }
+#horarios .sec-title { color: #0E0E0E; }
+#horarios .sec-title em { color: var(--red); }
+#horarios .sec-title::after { background: var(--red); }
+
+.cron-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+
+/* Card base — branco puro */
+.cron-card {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid rgba(0,0,0,0.09);
+  box-shadow:
+    0 4px 16px rgba(0,0,0,0.07),
+    0 1px 4px rgba(0,0,0,0.05);
+  transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease);
+  position: relative;
+}
+
+/* Barra vermelha no topo — cresce no hover */
+.cron-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--red), #FF5C5C);
+  box-shadow: 0 2px 14px rgba(232,24,27,0.45);
+}
+
+/* Linha lateral vermelha que aparece no hover */
+.cron-card::after {
+  content: '';
+  position: absolute; top: 0; left: 0; bottom: 0;
+  width: 0;
+  background: linear-gradient(to bottom, var(--red), rgba(232,24,27,0.3));
+  transition: width 0.4s var(--ease);
+  border-radius: 14px 0 0 14px;
+}
+.cron-card:hover::after { width: 4px; }
+
+.cron-card:hover {
+  transform: translateY(-14px);
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.13),
+    0 8px 20px rgba(232,24,27,0.12),
+    0 0 0 2px rgba(232,24,27,0.12);
+}
+
+/* Header do card */
+.cron-header {
+  padding: 22px 24px 18px;
+  display: flex; align-items: center; gap: 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+  background: linear-gradient(135deg, #FFF5F5 0%, #FFF9F9 100%);
+}
+.cron-icon {
+  width: 48px; height: 48px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--red) 0%, #FF4444 100%);
+  box-shadow: 0 6px 18px rgba(232,24,27,0.35);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+.cron-title {
+  font-family: var(--cond);
+  font-size: 1.05rem; font-weight: 800;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: #0E0E0E;
+}
+.cron-subtitle {
+  font-size: 0.65rem;
+  font-family: var(--cond); letter-spacing: 2px;
+  text-transform: uppercase; margin-top: 3px;
+  color: #9A9A9A;
+}
+
+/* Linhas de aula */
+.aula-row {
+  padding: 15px 24px;
+  display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 1px solid rgba(0,0,0,0.055);
+  transition: background var(--tf), padding-left var(--tf);
+  gap: 12px;
+}
+.aula-row:last-child { border-bottom: none; }
+.aula-row:hover {
+  background: #FEF6F6;
+  padding-left: 30px;
+}
+
+/* Texto da modalidade — preto forte */
+.aula-tipo {
+  display: block;
+  font-family: var(--cond);
+  font-size: 0.95rem; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: #1A1A1A;
+}
+/* Dias — vermelho vivo */
+.aula-dias {
+  display: block;
+  font-size: 0.6rem; font-family: var(--cond);
+  letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--red);
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+/* Badge de horário — destaque máximo */
+.aula-time {
+  font-family: var(--disp);
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: var(--red);
+  background: rgba(232,24,27,0.08);
+  border: 1.5px solid rgba(232,24,27,0.22);
+  padding: 7px 14px;
+  border-radius: 7px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all var(--tf) var(--ease);
+  text-shadow: 0 0 12px rgba(232,24,27,0.25);
+}
+.aula-row:hover .aula-time {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(232,24,27,0.4);
+  text-shadow: none;
+}
+
+/* ═══════════════════════════════════════════
+   PLANOS DE BATALHA
+═══════════════════════════════════════════ */
+#planos { background: #090909; }
+
+.pricing-wrap { max-width: 660px; margin: 0 auto; }
+
+.pricing-card {
+  background: var(--panel);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--sh-card);
+  position: relative;
+}
+/* Brilho topo */
+.pricing-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, var(--red) 30%, #FF6060 50%, var(--red) 70%, transparent 100%);
+  box-shadow: 0 0 24px var(--red-glow);
+}
+/* Halo superior */
+.pricing-card::after {
+  content: '';
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: 80%; height: 200px;
+  background: radial-gradient(ellipse at top, rgba(232,24,27,0.09) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.pricing-head {
+  padding: 44px 44px 32px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.pricing-head h3 {
+  font-family: var(--disp);
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: rgba(255,255,255,0.95);
+}
+.pricing-head p {
+  font-size: 0.78rem; color: var(--muted); margin-top: 4px;
+  font-family: var(--cond); letter-spacing: 2px;
+}
+
+.badge-tag {
+  position: absolute; top: 0; right: 0;
+  background: linear-gradient(135deg, var(--red), var(--red2));
+  color: #fff;
+  font-family: var(--cond);
+  font-size: 0.55rem; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase;
+  width: 90px; height: 90px;
+  clip-path: polygon(100% 0, 100% 100%, 0 0);
+  display: flex; align-items: flex-start; justify-content: flex-end;
+  padding: 12px 10px 0 0;
+  box-shadow: 0 0 20px rgba(232,24,27,0.3);
+}
+
+.pricing-list { padding: 12px 0; }
+
+.pricing-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 44px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  transition: background var(--tf), padding-left var(--tf);
+  gap: 16px;
+}
+.pricing-row:last-child { border-bottom: none; }
+.pricing-row:hover { background: rgba(232,24,27,0.05); padding-left: 52px; }
+
+.pricing-row-left {
+  display: flex; align-items: center; gap: 14px;
+}
+.pricing-row-left i {
+  color: var(--red); font-size: 0.9rem;
+  filter: drop-shadow(0 0 6px rgba(232,24,27,0.5));
+  width: 18px; text-align: center;
+}
+.pricing-row-left span {
+  font-family: var(--cond);
+  font-size: 0.95rem; font-weight: 500;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: rgba(255,255,255,0.8);
+}
+
+/* PREÇO em destaque máximo */
+.price-tag {
+  font-family: var(--disp);
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  background: linear-gradient(130deg, #FF5C5C 0%, var(--red) 50%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 8px rgba(232,24,27,0.45));
+  white-space: nowrap;
+}
+
+.pricing-footer {
+  padding: 32px 44px 44px;
+  border-top: 1px solid var(--line);
+}
+.pricing-footer .btn-primary { width: 100%; justify-content: center; }
+
+/* ═══════════════════════════════════════════
+   NOSSA ESSÊNCIA
+═══════════════════════════════════════════ */
+#historia { background: var(--black2); }
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.pillar-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 50px 36px 44px;
+  text-align: center;
+  position: relative; overflow: hidden;
+  transition: transform var(--t) var(--ease), box-shadow var(--t), border-color var(--t);
+  box-shadow: var(--sh-card);
+}
+.pillar-card::before {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--red), transparent);
+  transform: scaleX(0);
+  transition: transform var(--t) var(--ease);
+}
+.pillar-card:hover::before { transform: scaleX(1); }
+.pillar-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(232,24,27,0.2);
+  box-shadow: var(--sh-lift), 0 0 30px rgba(232,24,27,0.07);
+}
+.pillar-icon-wrap {
+  width: 72px; height: 72px;
+  background: var(--red-soft);
+  border: 1px solid var(--line-red);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 28px;
+  transition: all var(--t) var(--ease);
+}
+.pillar-card:hover .pillar-icon-wrap {
+  background: rgba(232,24,27,0.22);
+  box-shadow: 0 0 20px rgba(232,24,27,0.3);
+  transform: scale(1.08);
+}
+.pillar-icon-wrap i {
+  font-size: 1.8rem; color: var(--red);
+  filter: drop-shadow(0 0 8px rgba(232,24,27,0.4));
+}
+.pillar-card h3 {
+  font-family: var(--cond);
+  font-size: 1.1rem; font-weight: 800;
+  letter-spacing: 3px; text-transform: uppercase;
+  margin-bottom: 14px; color: rgba(255,255,255,0.92);
+}
+.pillar-card p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+
+/* ═══════════════════════════════════════════
+   BENEFÍCIOS
+═══════════════════════════════════════════ */
+#beneficios { background: #0A0909; }
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+.benefit-card {
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-top: 2px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  padding: 40px 24px 36px;
+  text-align: center;
+  transition: transform var(--t) var(--ease), border-top-color var(--tf), box-shadow var(--t);
+  box-shadow: var(--sh-card);
+}
+.benefit-card:hover {
+  transform: translateY(-8px);
+  border-top-color: var(--red);
+  box-shadow: var(--sh-lift), 0 -3px 20px rgba(232,24,27,0.12);
+}
+.benefit-card i {
+  font-size: 2rem; color: var(--red);
+  margin-bottom: 18px; display: block;
+  filter: drop-shadow(0 0 8px rgba(232,24,27,0.4));
+  transition: transform var(--t) var(--ease), filter var(--t);
+}
+.benefit-card:hover i {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 16px rgba(232,24,27,0.7));
+}
+.benefit-card h4 {
+  font-family: var(--cond);
+  font-size: 0.8rem; font-weight: 800;
+  letter-spacing: 3px; text-transform: uppercase;
+  margin-bottom: 10px; color: rgba(255,255,255,0.9);
+}
+.benefit-card p { font-size: 0.82rem; color: var(--muted); }
+
+/* ═══════════════════════════════════════════
+   CALENDÁRIO
+═══════════════════════════════════════════ */
+#calendario { background: var(--black2); }
+
+.cal-wrapper {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 28px; align-items: start;
+}
+
+.cal-box {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: var(--sh-card);
+}
+.cal-month {
+  font-family: var(--cond);
+  font-size: 0.65rem; font-weight: 700;
+  letter-spacing: 5px; text-transform: uppercase;
+  color: var(--red);
+  text-align: center; margin-bottom: 24px;
+  text-shadow: 0 0 12px rgba(232,24,27,0.4);
+}
+.days-grid {
+  display: grid; grid-template-columns: repeat(7, 1fr);
+  gap: 7px; text-align: center;
+}
+.day {
+  padding: 11px 4px;
+  background: rgba(0,0,0,0.4);
+  color: rgba(255,255,255,0.15);
+  font-size: 0.75rem;
+  border-radius: 5px;
+  transition: background var(--tf);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+.day.active { color: rgba(255,255,255,0.7); }
+.day.today {
+  background: linear-gradient(135deg, var(--red), var(--red2));
+  color: #fff; font-weight: 700;
+  box-shadow: 0 0 18px var(--red-glow);
+  border-color: transparent;
+}
+
+.events-list { display: flex; flex-direction: column; gap: 10px; }
+.event-row {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--red);
+  border-radius: 0 8px 8px 0;
+  padding: 18px 22px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px;
+  transition: transform var(--tf), border-left-color var(--tf), box-shadow var(--tf);
+  box-shadow: var(--sh-card);
+  position: relative; overflow: hidden;
+}
+.event-row::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: rgba(232,24,27,0.04);
+  transform: translateX(-100%);
+  transition: transform var(--t) var(--ease);
+}
+.event-row:hover::before { transform: translateX(0); }
+.event-row:hover { transform: translateX(8px); box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
+.event-row-left strong {
+  font-family: var(--cond);
+  font-size: 0.78rem; font-weight: 800;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--red);
+  display: block; margin-bottom: 3px;
+}
+.event-row-left span {
+  font-family: var(--cond);
+  font-size: 0.82rem; font-weight: 500;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: rgba(255,255,255,0.75);
+}
+.event-badge {
+  font-family: var(--cond);
+  font-size: 0.62rem; font-weight: 800;
+  letter-spacing: 2px; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 4px;
+  white-space: nowrap; flex-shrink: 0;
+}
+.badge-gold   { color: #FFD700; background: rgba(255,215,0,0.1);    border: 1px solid rgba(255,215,0,0.3);    box-shadow: 0 0 10px rgba(255,215,0,0.1); }
+.badge-silver { color: #C0C0C0; background: rgba(192,192,192,0.08); border: 1px solid rgba(192,192,192,0.25); }
+.badge-red    { color: var(--red); background: var(--red-xs);       border: 1px solid var(--line-red); }
+
+/* ═══════════════════════════════════════════
+   GALERIA
+═══════════════════════════════════════════ */
+#galeria { background: #090909; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  grid-auto-rows: 220px;
+  gap: 10px;
+}
+.photo {
+  background-size: cover; background-position: center;
+  border-radius: 6px;
+  filter: grayscale(1) brightness(0.6);
+  transition: filter 0.6s var(--ease), transform 0.5s var(--ease), box-shadow 0.5s;
+  position: relative; overflow: hidden; cursor: pointer;
+}
+.photo::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(232,24,27,0.18) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity var(--t) var(--ease);
+}
+.photo:hover::after { opacity: 1; }
+.photo:hover {
+  filter: grayscale(0) brightness(1.05) saturate(1.1);
+  transform: scale(1.03);
+  z-index: 2;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.65), 0 0 20px rgba(232,24,27,0.1);
+}
+
+/* ═══════════════════════════════════════════
+   PARCEIROS
+═══════════════════════════════════════════ */
+#parceiros { background: var(--black2); }
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+.partner-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 44px 24px;
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 20px;
+  transition: transform var(--t) var(--ease), border-color var(--t), box-shadow var(--t);
+  box-shadow: var(--sh-card);
+  font-family: var(--cond);
+  font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: var(--muted);
+}
+.partner-card img {
+  max-width: 96px; height: auto;
+  filter: grayscale(1) brightness(1.4);
+  opacity: 0.5;
+  transition: all var(--t) var(--ease);
+}
+.partner-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(232,24,27,0.25);
+  box-shadow: var(--sh-lift), 0 0 24px rgba(232,24,27,0.07);
+}
+.partner-card:hover img { filter: none; opacity: 1; transform: scale(1.08); }
+.partner-card:hover { color: rgba(255,255,255,0.7); }
+
+/* ═══════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════ */
+footer {
+  background: var(--black2);
+  border-top: 1px solid var(--line-red);
+  padding: 80px 5% 44px;
+  position: relative;
+}
+footer::before {
+  content: '';
+  position: absolute; top: -1px; left: 5%; right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(232,24,27,0.7) 35%, rgba(232,24,27,0.7) 65%, transparent);
+  box-shadow: 0 0 20px rgba(232,24,27,0.2);
+}
+.footer-grid {
+  max-width: 1340px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 48px;
+  padding-bottom: 52px;
+  border-bottom: 1px solid var(--line);
+}
+.footer-col h4 {
+  font-family: var(--cond);
+  font-size: 0.65rem; font-weight: 800;
+  letter-spacing: 4px; text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 28px;
+  text-shadow: 0 0 10px rgba(232,24,27,0.3);
+}
+.footer-col p, .footer-col address {
+  font-size: 0.85rem; color: var(--muted); line-height: 1.75;
+  font-style: normal;
+}
+.footer-col a {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.85rem; color: var(--muted);
+  margin-bottom: 12px;
+  transition: color var(--tf), transform var(--tf);
+}
+.footer-col a:hover { color: rgba(255,255,255,0.85); transform: translateX(5px); }
+.footer-col a i { color: var(--red); width: 18px; text-align: center; opacity: 0.85; }
+
+.social-row {
+  display: flex; gap: 10px; margin-top: 24px;
+}
+.social-a {
+  width: 40px; height: 40px;
+  border: 1px solid rgba(232,24,27,0.22);
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted) !important;
+  font-size: 1rem;
+  transition: all var(--tf) !important;
+  transform: none !important;
+  margin-bottom: 0 !important;
+}
+.social-a:hover {
+  background: rgba(232,24,27,0.1) !important;
+  border-color: var(--red) !important;
+  color: var(--red) !important;
+  box-shadow: 0 0 16px rgba(232,24,27,0.25) !important;
+  transform: translateY(-3px) !important;
+}
+
+.map-box {
+  height: 200px; border-radius: 8px; overflow: hidden;
+  filter: grayscale(1) contrast(1.15);
+  border: 1px solid var(--line);
+  box-shadow: var(--sh-card);
+  transition: filter var(--t);
+}
+.map-box:hover { filter: grayscale(0.5) contrast(1.05); }
+
+.footer-copy {
+  max-width: 1340px; margin: 0 auto;
+  padding-top: 44px;
+  text-align: center;
+  font-family: var(--cond);
+  font-size: 0.6rem; font-weight: 600;
+  letter-spacing: 4px; text-transform: uppercase;
+  color: rgba(255,255,255,0.2);
+}
+.footer-copy span { color: var(--red); }
+
+/* ═══════════════════════════════════════════
+   WHATSAPP FLOAT
+═══════════════════════════════════════════ */
+.wa-float {
+  position: fixed; bottom: 28px; right: 28px;
+  width: 62px; height: 62px;
+  background: linear-gradient(135deg, #25D366, #1AAB53);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.75rem; color: #fff;
+  box-shadow: 0 10px 32px rgba(37,211,102,0.4), 0 4px 12px rgba(0,0,0,0.5);
+  z-index: 700;
+  transition: transform var(--t) var(--ease), box-shadow var(--t);
+}
+.wa-float::before {
+  content: '';
+  position: absolute; inset: -7px;
+  border: 2px solid rgba(37,211,102,0.35);
+  border-radius: 50%;
+  animation: ring 2.4s ease-out infinite;
+}
+@keyframes ring { 0%{transform:scale(1);opacity:0.7} 100%{transform:scale(1.6);opacity:0} }
+.wa-float:hover {
+  transform: scale(1.12) rotate(10deg);
+  box-shadow: 0 16px 44px rgba(37,211,102,0.55), 0 6px 18px rgba(0,0,0,0.5);
+}
+
+/* ═══════════════════════════════════════════
+   REVEAL ANIMATION
+═══════════════════════════════════════════ */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+}
+.reveal.in { opacity: 1; transform: none; }
+.reveal-left  { transform: translateX(-28px); }
+.reveal-right { transform: translateX(28px); }
+.reveal-left.in, .reveal-right.in { transform: none; }
+.d1 { transition-delay: 0.08s; }
+.d2 { transition-delay: 0.16s; }
+.d3 { transition-delay: 0.24s; }
+.d4 { transition-delay: 0.32s; }
+
+/* ═══════════════════════════════════════════
+   ACESSIBILIDADE — reduced motion
+═══════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════ */
+@media (max-width: 1100px) {
+  .nav-menu { display: none; }
+  .hamburger { display: flex; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .cal-wrapper { grid-template-columns: 1fr; }
+  section { padding: 80px 5%; }
+}
+@media (max-width: 768px) {
+  .hero h1 { font-size: clamp(2.4rem, 12vw, 5rem); }
+  .hero-logo { width: 120px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .gallery-grid { grid-auto-rows: 180px; }
+  .pricing-head, .pricing-row, .pricing-footer { padding-left: 28px; padding-right: 28px; }
+}
+@media (max-width: 480px) {
+  .hero-actions { flex-direction: column; }
+  .btn-primary, .btn-ghost { width: 100%; justify-content: center; }
+  .cron-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 150px; }
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+<!-- Progress bar -->
+<div id="pgbar"></div>
+
+<!-- Mobile drawer -->
+<nav class="drawer" id="drawer" aria-label="Menu mobile">
+  <a href="#destaque"   onclick="closeDrawer()">Destaque</a>
+  <a href="#historia"   onclick="closeDrawer()">Pilares</a>
+  <a href="#beneficios" onclick="closeDrawer()">Benefícios</a>
+  <a href="#horarios"   onclick="closeDrawer()">Cronograma</a>
+  <a href="#planos"     onclick="closeDrawer()">Planos</a>
+  <a href="#galeria"    onclick="closeDrawer()">Galeria</a>
+  <a href="https://wa.me/5571983698558" class="drawer-cta" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i> Iniciar Treinos
+  </a>
+</nav>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="hdr-inner">
+    <a href="#" class="logo">
+      <img src="https://raw.githubusercontent.com/brunoluissantos7-netizen/logo-pequena-arion-team/main/ChatGPT%20Image%2023%20de%20fev.%20de%202026,%2015_42_25%20(2).png" class="logo-img" width="44" height="44" alt="Logo Arion Team">
+      <div class="logo-text">
+        ARION TEAM
+        <span>BJJ · Lutas · Judo</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="#destaque" class="nav-cta">DESTAQUE DO MÊS</a></li>
+      <li><a href="#historia">PILARES</a></li>
+      <li><a href="#beneficios">BENEFÍCIOS</a></li>
+      <li><a href="#horarios">CRONOGRAMA</a></li>
+      <li><a href="#planos">PLANOS</a></li>
+      <li><a href="#calendario">CALENDÁRIO</a></li>
+      <li><a href="#galeria">GALERIA</a></li>
+      <li><a href="#contato">CONTATO</a></li>
+    </ul>
+    <div class="flags-row">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/250px-Flag_of_Brazil.svg.png" width="20" height="14" alt="Brasil" loading="lazy">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Bandeira_da_Bahia.svg/250px-Bandeira_da_Bahia.svg.png" width="20" height="14" alt="Bahia" loading="lazy">
+    </div>
+    <button class="hamburger" id="ham" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Lutadores da Arion Team em treino"></div>
+  <div class="hero-content">
+    <img src="https://raw.githubusercontent.com/brunoluissantos7-netizen/logo-pequena-arion-team/main/ChatGPT%20Image%2023%20de%20fev.%20de%202026,%2015_42_25%20(2).png" class="hero-logo" width="150" height="150" alt="Arion Team" fetchpriority="high">
+    <h1>
+      <span class="line1">A EXCELÊNCIA É O HÁBITO.</span>
+      <span class="line2">A VITÓRIA É O DESTINO.</span>
+    </h1>
+    <p class="hero-sub">Simões Filho · Bahia · Arte Marcial de Elite</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/5571983698558" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i> INICIAR TREINOS
+      </a>
+      <a href="#horarios" class="btn-ghost">
+        <i class="fas fa-calendar-alt" aria-hidden="true"></i> VER CRONOGRAMA
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Rolar</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══ DESTAQUE DO MÊS ═══ -->
+<section id="destaque">
+  <div class="inner">
+    <div class="eyebrow reveal">Reconhecimento</div>
+    <h2 class="sec-title reveal">DESTAQUE DO <em>MÊS</em></h2>
+    <div class="destaque-frame reveal">
+      <img src="https://raw.githubusercontent.com/arionteamjiuba-spec/Destaque-do-M-s-Arion/main/Gemini_Generated_Image_womw46womw46womw.png" alt="Destaque do Mês" loading="lazy">
+      <div class="destaque-label">GUERREIRO EM FOCO</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MODALIDADES ═══ -->
+<section id="video-treino">
+  <div class="inner">
+    <div class="eyebrow reveal">O que ensinamos</div>
+    <h2 class="sec-title reveal">MODALIDADES DO <em>GUERREIRO</em></h2>
+    <div class="feat-img-wrap reveal">
+      <img src="https://raw.githubusercontent.com/brunoluissantos7-netizen/video-arion-team/main/ChatGPT%20Image%2023%20de%20fev.%20de%202026,%2012_16_02.png" alt="Modalidades Arion Team" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CRONOGRAMA ═══ -->
+<section id="horarios">
+  <div class="inner">
+    <div class="eyebrow reveal">Horários</div>
+    <h2 class="sec-title reveal">CRONOGRAMA DE <em>COMBATE</em></h2>
+    <div class="cron-grid">
+
+      <div class="cron-card cron-card-1 reveal d1">
+        <div class="cron-header">
+          <div class="cron-icon" aria-hidden="true">🥋</div>
+          <div class="cron-header-text">
+            <div class="cron-title">Jiu-Jitsu</div>
+            <div class="cron-subtitle">BJJ · Grappling</div>
+          </div>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Adulto</span>
+            <span class="aula-dias">Seg • Qua • Sex</span>
+          </div>
+          <span class="aula-time">19:30 – 21:00</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Adulto</span>
+            <span class="aula-dias">Ter • Qua • Qui</span>
+          </div>
+          <span class="aula-time">15:00 – 16:30</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Kids (08 – 13 anos)</span>
+            <span class="aula-dias">Ter • Qui</span>
+          </div>
+          <span class="aula-time">18:10 – 19:30</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Mirim (04 – 07 anos)</span>
+            <span class="aula-dias">Seg • Qua</span>
+          </div>
+          <span class="aula-time">18:10 – 19:30</span>
+        </div>
+      </div>
+
+      <div class="cron-card cron-card-2 reveal d2">
+        <div class="cron-header">
+          <div class="cron-icon" aria-hidden="true">🥊</div>
+          <div class="cron-header-text">
+            <div class="cron-title">Lutas</div>
+            <div class="cron-subtitle">Boxe · Kickboxing · Livre</div>
+          </div>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Boxe</span>
+            <span class="aula-dias">Seg • Qua • Sex</span>
+          </div>
+          <span class="aula-time">18:30 – 20:00</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Kickboxing</span>
+            <span class="aula-dias">Seg • Qua • Sex</span>
+          </div>
+          <span class="aula-time">19:30 – 21:00</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Luta Livre</span>
+            <span class="aula-dias">Ter • Qui</span>
+          </div>
+          <span class="aula-time">19:30 – 21:00</span>
+        </div>
+      </div>
+
+      <div class="cron-card cron-card-3 reveal d3">
+        <div class="cron-header">
+          <div class="cron-icon" aria-hidden="true">🥷</div>
+          <div class="cron-header-text">
+            <div class="cron-title">Judô & Hapkido</div>
+            <div class="cron-subtitle">Tradição · Técnica · Respeito</div>
+          </div>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Judô Mirim</span>
+            <span class="aula-dias">Ter • Qui</span>
+          </div>
+          <span class="aula-time">16:00 – 17:00</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Judô Kids</span>
+            <span class="aula-dias">Ter • Qui</span>
+          </div>
+          <span class="aula-time">17:00 – 18:00</span>
+        </div>
+        <div class="aula-row">
+          <div class="aula-info">
+            <span class="aula-tipo">Hapkido Adulto</span>
+            <span class="aula-dias">Ter • Qui</span>
+          </div>
+          <span class="aula-time">19:30 – 20:30</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PLANOS ═══ -->
+<section id="planos">
+  <div class="inner">
+    <div class="eyebrow reveal">Investimento</div>
+    <h2 class="sec-title reveal">PLANOS DE <em>BATALHA</em></h2>
+    <div class="pricing-wrap reveal">
+      <div class="pricing-card">
+        <div class="badge-tag">FOCO</div>
+        <div class="pricing-head">
+          <div>
+            <h3>Modalidades<br>Adulto/Kids</h3>
+          </div>
+        </div>
+        <div class="pricing-list">
+          <div class="pricing-row">
+            <div class="pricing-row-left">
+              <i class="fas fa-shield-alt" aria-hidden="true"></i>
+              <span>Jiu-Jitsu / Luta Livre</span>
+            </div>
+            <span class="price-tag">R$ 120,00</span>
+          </div>
+          <div class="pricing-row">
+            <div class="pricing-row-left">
+              <i class="fas fa-fist-raised" aria-hidden="true"></i>
+              <span>Boxe</span>
+            </div>
+            <span class="price-tag">R$ 100,00</span>
+          </div>
+          <div class="pricing-row">
+            <div class="pricing-row-left">
+              <i class="fas fa-bolt" aria-hidden="true"></i>
+              <span>Kickboxing</span>
+            </div>
+            <span class="price-tag">R$ 100,00</span>
+          </div>
+          <div class="pricing-row">
+            <div class="pricing-row-left">
+              <i class="fas fa-user-ninja" aria-hidden="true"></i>
+              <span>Hapkido</span>
+            </div>
+            <span class="price-tag">R$ 100,00</span>
+          </div>
+        </div>
+        <div class="pricing-footer">
+          <a href="https://wa.me/5571983698558" class="btn-primary" target="_blank" rel="noopener noreferrer">
+            ALISTAR-SE
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ESSÊNCIA ═══ -->
+<section id="historia">
+  <div class="inner">
+    <div class="eyebrow reveal">Nossa identidade</div>
+    <h2 class="sec-title reveal">NOSSA <em>ESSÊNCIA</em></h2>
+    <div class="pillars-grid">
+      <div class="pillar-card reveal d1">
+        <div class="pillar-icon-wrap"><i class="fas fa-user-ninja" aria-hidden="true"></i></div>
+        <h3>TRADIÇÃO</h3>
+        <p>Fábrica de talentos, a Arion Team é o epicentro do BJJ de elite na região.</p>
+      </div>
+      <div class="pillar-card reveal d2">
+        <div class="pillar-icon-wrap"><i class="fas fa-fist-raised" aria-hidden="true"></i></div>
+        <h3>DOMÍNIO ABSOLUTO</h3>
+        <p>Treinamos para que sua mente controle o corpo e sua técnica anule qualquer força bruta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BENEFÍCIOS ═══ -->
+<section id="beneficios">
+  <div class="inner">
+    <div class="eyebrow reveal">Por que treinar aqui</div>
+    <h2 class="sec-title reveal">O PODER DO <em>JIU-JITSU</em></h2>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal d1"><i class="fas fa-shield-alt" aria-hidden="true"></i><h4>DEFESA REAL</h4><p>Eficiência para situações reais.</p></div>
+      <div class="benefit-card reveal d2"><i class="fas fa-brain" aria-hidden="true"></i><h4>DISCIPLINA</h4><p>Foco mental absoluto.</p></div>
+      <div class="benefit-card reveal d3"><i class="fas fa-fire" aria-hidden="true"></i><h4>PERFORMANCE</h4><p>Condicionamento físico de elite.</p></div>
+      <div class="benefit-card reveal d4"><i class="fas fa-handshake" aria-hidden="true"></i><h4>IRMANDADE</h4><p>Lealdade como mandamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CALENDÁRIO ═══ -->
+<section id="calendario">
+  <div class="inner">
+    <div class="eyebrow reveal">Competições</div>
+    <h2 class="sec-title reveal">MISSÃO <em>DIÁRIA</em></h2>
+    <div class="cal-wrapper">
+      <div class="cal-box reveal reveal-left">
+        <div class="cal-month" id="calMonth">Carregando…</div>
+        <div class="days-grid" id="calDays" role="img" aria-label="Mini calendário do mês atual"></div>
+      </div>
+      <div class="events-list reveal reveal-right">
+        <div class="event-row">
+          <div class="event-row-left">
+            <strong>AGO 2026</strong>
+            <span>Copa Verão</span>
+          </div>
+          <span class="event-badge badge-gold">🥇 OURO</span>
+        </div>
+        <div class="event-row">
+          <div class="event-row-left">
+            <strong>SET 2026</strong>
+            <span>Open Salvador</span>
+          </div>
+          <span class="event-badge badge-red">MISSÃO</span>
+        </div>
+        <div class="event-row">
+          <div class="event-row-left">
+            <strong>OUT 2026</strong>
+            <span>Copa Salvador</span>
+          </div>
+          <span class="event-badge badge-silver">🥈 PRATA</span>
+        </div>
+        <div class="event-row">
+          <div class="event-row-left">
+            <strong>NOV 2026</strong>
+            <span>Copa Nordeste</span>
+          </div>
+          <span class="event-badge badge-silver">🥈 PRATA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALERIA ═══ -->
+<section id="galeria" style="background:#090909">
+  <div class="inner">
+    <div class="eyebrow reveal">Momentos</div>
+    <h2 class="sec-title reveal">ESTILO DE <em>VIDA</em></h2>
+    <div class="gallery-grid">
+      <div class="photo reveal d1" role="img" aria-label="Treino Arion Team" style="background-image:url('https://raw.githubusercontent.com/brunoluissantos7-netizen/foto-arion-tem-01/main/Captura%20de%20tela%202026-02-23%20081424.png')"></div>
+      <div class="photo reveal d2" role="img" aria-label="Treino Arion Team" style="background-image:url('https://raw.githubusercontent.com/brunoluissantos7-netizen/arion-team-2-foto/main/Captura%20de%20tela%202026-02-23%20081458.png')"></div>
+      <div class="photo reveal d3" role="img" aria-label="Treino Arion Team" style="background-image:url('https://raw.githubusercontent.com/brunoluissantos7-netizen/arion-team-3-foto/main/Captura%20de%20tela%202026-02-23%20081516.png')"></div>
+      <div class="photo reveal d4" role="img" aria-label="Treino Arion Team" style="background-image:url('https://raw.githubusercontent.com/brunoluissantos7-netizen/arion-team-4-foto/main/Captura%20de%20tela%202026-02-23%20081625.png')"></div>
+      <div class="photo reveal"   role="img" aria-label="Treino Arion Team" style="background-image:url('https://raw.githubusercontent.com/brunoluissantos7-netizen/arion-team-5-foto/main/Captura%20de%20tela%202026-02-23%20085732.png')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PARCEIROS ═══ -->
+<section id="parceiros">
+  <div class="inner">
+    <div class="eyebrow reveal">Apoiadores</div>
+    <h2 class="sec-title reveal">PARCEIROS <em>DA EQUIPE</em></h2>
+    <div class="partners-grid">
+      <div class="partner-card reveal d1">
+        <img src="https://raw.githubusercontent.com/arionteamjiuba-spec/logo-1/main/ChatGPT_Image_23_de_fev._de_2026__16_44_04-removebg-preview.png" alt="Divino Sushi" loading="lazy">
+        Divino Sushi
+      </div>
+      <div class="partner-card reveal d2">
+        <img src="https://raw.githubusercontent.com/arionteamjiuba-spec/parceiro-2/main/Logomarca%20Cantim%20Branca.png" alt="Cantim da Roça" loading="lazy">
+        Cantim da Roça
+      </div>
+      <div class="partner-card reveal d3">
+        <img src="https://raw.githubusercontent.com/arionteamjiuba-spec/PARCEIRO-3/main/Logo_do_Centro_Educacional_Silva_N%C3%A9ry-removebg-preview.png" alt="Silva Nery" loading="lazy">
+        Centro Educacional Silva Néry
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══ FOOTER / CONTATO ═══ -->
+<footer id="contato">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>Arion Team BJJ</h4>
+      <address>
+        Av. Rivaldo Gomes Guimarães, 653<br>
+        Simões Filho – BA<br>
+        Formando campeões.
+      </address>
+      <div class="social-row">
+        <a href="https://www.facebook.com/profile.php?id=100069380591565" class="social-a" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/arionteam_bahia/" class="social-a" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://wa.me/5571983698558" class="social-a" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Endereço</h4>
+      <a href="#contato"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> CIA 1, Quadra 5</a>
+      <a href="#contato"><i class="fas fa-city" aria-hidden="true"></i> Simões Filho – BA</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="tel:+5571983698558"><i class="fas fa-phone" aria-hidden="true"></i> (71) 983 698 558</a>
+      <a href="https://wa.me/5571983698558" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+    </div>
+    <div class="footer-col">
+      <h4>Localização</h4>
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.355146051515!2d-38.4014!3d-12.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDQ4JzAwLjAiUyAzOMKwMjQnMDQuOCJX!5e0!3m2!1spt-BR!2sbr!4v1620000000000" width="100%" height="100%" style="border:0" allowfullscreen loading="lazy" title="Localização da Arion Team no mapa"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copy">
+    OSS! <span>·</span> © 2026 ARION TEAM <span>·</span> DESIGNED BY BRUNO LUIS
+  </div>
+</footer>
+
+<!-- WhatsApp float -->
+<a href="https://wa.me/5571983698558" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<script>
+/* ── Progress bar ── */
+const pgbar = document.getElementById('pgbar');
+window.addEventListener('scroll', () => {
+  const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  pgbar.style.width = pct + '%';
+}, { passive: true });
+
+/* ── Header scroll ── */
+const hdr = document.getElementById('hdr');
+window.addEventListener('scroll', () => {
+  hdr.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+/* ── Hamburger ── */
+const ham  = document.getElementById('ham');
+const drwr = document.getElementById('drawer');
+ham.onclick = () => {
+  const isOpen = ham.classList.toggle('open');
+  drwr.classList.toggle('open');
+  ham.setAttribute('aria-expanded', isOpen);
+  document.body.style.overflow = drwr.classList.contains('open') ? 'hidden' : '';
+};
+function closeDrawer() {
+  ham.classList.remove('open');
+  drwr.classList.remove('open');
+  ham.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+
+/* ── Reveal on scroll ── */
+const revEls = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    // Stagger sibling reveals
+    const siblings = [...e.target.parentElement.querySelectorAll(':scope > .reveal')];
+    const idx = siblings.indexOf(e.target);
+    setTimeout(() => e.target.classList.add('in'), idx * 90);
+    obs.unobserve(e.target);
+  });
+}, { threshold: 0.1 });
+revEls.forEach(el => obs.observe(el));
+
+/* ── Active nav on scroll ── */
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-menu a');
+const io2 = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(l => l.classList.remove('active'));
+      const match = document.querySelector(`.nav-menu a[href="#${e.target.id}"]`);
+      if (match) match.classList.add('active');
+    }
+  });
+}, { threshold: 0.4 });
+sections.forEach(s => io2.observe(s));
+
+/* ── Mini calendário dinâmico (mês atual) ── */
+(function renderCalendar() {
+  const months = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+  const today = new Date();
+  const year = today.getFullYear();
+  const month = today.getMonth();
+  const todayDate = today.getDate();
+
+  document.getElementById('calMonth').textContent = `${months[month]} ${year}`;
+
+  const firstDay = new Date(year, month, 1).getDay();
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const grid = document.getElementById('calDays');
+
+  const weekdays = ['D','S','T','Q','Q','S','S'];
+  let html = weekdays.map(w => `<div class="day" aria-hidden="true">${w}</div>`).join('');
+
+  for (let i = 0; i < firstDay; i++) {
+    html += `<div class="day"></div>`;
+  }
+  for (let d = 1; d <= daysInMonth; d++) {
+    const isToday = d === todayDate;
+    html += `<div class="day active${isToday ? ' today' : ''}">${d}</div>`;
+  }
+  grid.innerHTML = html;
+})();
+</script>
+
+</body>
+</html>
